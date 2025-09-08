@@ -1,0 +1,3 @@
+- GitHub hosts Git repositories online
+- It makes collaboration easier with pull requests
+- Developers can review, comment, and merge code
